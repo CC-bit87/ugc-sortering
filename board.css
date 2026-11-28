@@ -1,0 +1,19 @@
+.board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
+.col { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px; min-height: 120px; }
+.col h3 { margin: 0 0 4px; font-size: 15px; display: flex; justify-content: space-between; }
+.col p.hint { margin: 0 0 8px; font-size: 12px; color: var(--muted); }
+.post { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin-top: 8px; font-size: 14px; }
+.post .meta { display: flex; justify-content: space-between; gap: 6px; font-size: 12px; color: var(--muted); }
+.post .text { margin: 6px 0; }
+.post .quote { font-style: italic; border-left: 3px solid var(--accent); padding-left: 8px; margin: 6px 0; }
+.post .why { font-size: 12px; color: var(--muted); margin: 4px 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.tag { font-size: 11px; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); }
+.tag.positiv { color: var(--ok); border-color: var(--ok); }
+.tag.negativ { color: var(--bad); border-color: var(--bad); }
+.tag.blandet, .tag.neutral { color: var(--warn); border-color: var(--warn); }
+.tag.flag { color: var(--bad); border-color: var(--bad); }
+.post select { margin-top: 6px; font-size: 12px; padding: 4px 6px; }
+.check { flex-direction: row; align-items: center; gap: 6px; }
+@media (max-width: 900px) { .board { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .board { grid-template-columns: 1fr; } }

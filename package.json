@@ -1,0 +1,12 @@
+{
+  "name": "ugc-sortering",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Webapp der sorterer brugergenereret indhold (UGC) med AI og faste regler for persondata og spam",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
