@@ -4,21 +4,30 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>UGC-sortering</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="board.css" />
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=2" />
+  <link rel="stylesheet" href="board.css?v=2" />
 </head>
 <body>
-  <header class="top">
-    <div>
-      <h1>UGC-sortering</h1>
-      <p class="sub">Sorterer kundernes opslag og anmeldelser, så marketing hurtigt finder det, der kan bruges.</p>
+  <div class="bar-top">
+    <div class="wrap bar-row">
+      <span class="brand">ugc-sortering</span>
+      <span class="tag-demo">Demo</span>
+      <span class="bar-note">Eksempeldata er opdigtede. Virker uden API-nøgle i demo-tilstand.</span>
+      <button id="btn-settings" class="ghost" type="button">Indstillinger</button>
     </div>
-    <button id="btn-settings" class="ghost">Indstillinger</button>
+  </div>
+  <header class="top">
+    <div class="wrap"><div class="hero">
+      <h1>UGC-sortering</h1>
+      <p class="sub">Sorterer kundernes opslag og anmeldelser, så marketing hurtigt finder det, der kan bruges.</p></div>
+    </div>
   </header>
 
-  <main>
+  <main class="wrap">
     <section class="panel">
-      <h2>1. Data</h2>
+      <h2><span class="step-no">01</span> Data</h2>
       <p>Upload produktkatalog (<code>sku, navn, maerke</code>) og opslag (<code>id, kilde, bruger, tekst</code>) som CSV, eller brug eksempeldata.</p>
       <div class="row">
         <label class="file"><input type="file" id="file-products" accept=".csv" /><span>Produktkatalog</span></label>
@@ -26,7 +35,7 @@
         <button id="btn-sample" class="ghost">Brug eksempeldata</button>
         <span id="data-info" class="muted"></span>
       </div>
-      <div class="row" style="margin-top:10px">
+      <div class="row">
         <label class="grow">Konkurrenter at holde øje med (kommasepareret, valgfri)
           <input id="competitors" type="text" placeholder="Fx: Kæde A, Kæde B" />
         </label>
@@ -36,7 +45,7 @@
 
     <section class="panel">
       <div class="row between">
-        <h2>2. Sortér</h2>
+        <h2><span class="step-no">02</span> Sortér</h2>
         <div class="row">
           <span id="provider-badge" class="badge"></span>
           <button id="btn-run" disabled>Sortér opslag</button>
@@ -72,7 +81,7 @@
     </form>
   </dialog>
 
-  <footer>Lavet af Chanthuru Christian · <a href="https://github.com/CC-bit87/ugc-sortering">Kildekode</a></footer>
+  <footer><div class="wrap">Lavet af Chanthuru Christian · <a href="https://github.com/CC-bit87/ugc-sortering">Kildekode</a></div></footer>
   <script type="module" src="app.js"></script>
 </body>
 </html>
